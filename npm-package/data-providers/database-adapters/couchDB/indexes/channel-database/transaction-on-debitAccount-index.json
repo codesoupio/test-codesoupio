@@ -1,0 +1,15 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      },
+      "creationTime": {
+        "$gte": "2022-09-01T00:00:00.01Z"
+      }
+    },
+    "fields": ["debitAccountId", "creationTime"]
+  },
+  "name": "transaction-on-debitAccount-index",
+  "ddoc": "transaction-on-debitAccount-index"
+}

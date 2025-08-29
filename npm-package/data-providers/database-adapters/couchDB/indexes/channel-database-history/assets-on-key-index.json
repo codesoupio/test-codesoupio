@@ -1,0 +1,7 @@
+{
+  "index": {
+    "fields": ["key", "timestamp"]
+  },
+  "name": "assets-on-key-index",
+  "ddoc": "assets-on-key-index"
+}

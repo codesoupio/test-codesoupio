@@ -1,0 +1,15 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      },
+      "status": {
+        "$eq": "to be authorised"
+      }
+    },
+    "fields": ["creationTime"]
+  },
+  "name": "transaction-to-be-authorised-index",
+  "ddoc": "transaction-to-be-authorised-index"
+}

@@ -1,0 +1,12 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Setting"
+      }
+    },
+    "fields": ["creationTime"]
+  },
+  "name": "setting-on-creationTime-index",
+  "ddoc": "setting-on-creationTime-index"
+}

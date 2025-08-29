@@ -1,0 +1,16 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Account"
+      },
+      "assets": {
+        "$exists": true
+      }
+    },
+    "fields": ["lastChangedTime"]
+  },
+  "ddoc": "account-with-assets-on-lastChangedTime-index",
+  "name": "account-with-assets-on-lastChangedTime-index",
+  "type": "json"
+}

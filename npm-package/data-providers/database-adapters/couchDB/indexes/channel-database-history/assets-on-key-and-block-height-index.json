@@ -1,0 +1,7 @@
+{
+  "index": {
+    "fields": ["key", "blockHeight"]
+  },
+  "name": "assets-on-key-and-block-height-index.json",
+  "ddoc": "assets-on-key-and-block-height-index.json"
+}

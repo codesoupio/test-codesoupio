@@ -1,0 +1,15 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Account"
+      },
+      "timestamp": {
+        "$gte": "2023-01-01T00:00:00.01Z"
+      }
+    },
+    "fields": ["timestamp"]
+  },
+  "name": "account-on-timestamp-index.json",
+  "ddoc": "account-on-timestamp-index.json"
+}

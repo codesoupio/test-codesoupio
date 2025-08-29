@@ -1,0 +1,15 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      },
+      "status": {
+        "$eq": "processed"
+      }
+    },
+    "fields": ["lastChangedTime"]
+  },
+  "name": "transaction-processed-on-lastChangedTime-index",
+  "ddoc": "transaction-processed-on-lastChangedTime-index"
+}

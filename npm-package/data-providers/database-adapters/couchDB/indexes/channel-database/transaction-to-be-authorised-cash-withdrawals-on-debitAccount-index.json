@@ -1,0 +1,21 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      },
+      "transactionType": {
+        "$eq": "cash withdrawal"
+      },
+      "status": {
+        "$eq": "to be authorised"
+      },
+      "creationTime": {
+        "$gte": "2022-09-01T00:00:00.01Z"
+      }
+    },
+    "fields": ["debitAccountId", "creationTime", "instrument"]
+  },
+  "name": "transaction-to-be-authorised-cash-withdrawals-on-debitAccount-index",
+  "ddoc": "transaction-to-be-authorised-cash-withdrawals-on-debitAccount-index"
+}

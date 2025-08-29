@@ -1,0 +1,15 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      },
+      "status": {
+        "$in": ["authorised", "to be processed"]
+      }
+    },
+    "fields": ["creationTime"]
+  },
+  "name": "transaction-for-processing-index",
+  "ddoc": "transaction-for-processing-index"
+}

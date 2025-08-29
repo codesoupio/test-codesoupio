@@ -1,0 +1,18 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      },
+      "status": {
+        "$in": ["to be authorised", "authorised", "processed"]
+      },
+      "creationTime": {
+        "$gte": "2022-08-01T00:00:00.01Z"
+      }
+    },
+    "fields": ["instructionReference", "creationTime"]
+  },
+  "name": "transaction-on-recent-instructionReference-index",
+  "ddoc": "transaction-on-recent-instructionReference-index"
+}

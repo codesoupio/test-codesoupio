@@ -1,0 +1,21 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      },
+      "transactionType": {
+        "$in": ["cash deposit", "cash transfer"]
+      },
+      "status": {
+        "$eq": "processed"
+      },
+      "unspentOutputStatus": {
+        "$eq": "unspent"
+      }
+    },
+    "fields": ["creationTime"]
+  },
+  "name": "transaction-with-unspent-status-index",
+  "ddoc": "transaction-with-unspent-status-index"
+}

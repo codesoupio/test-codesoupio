@@ -1,0 +1,12 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Transaction"
+      }
+    },
+    "fields": ["instructionReference", "creationTime"]
+  },
+  "name": "transaction-on-instructionReference-index",
+  "ddoc": "transaction-on-instructionReference-index"
+}

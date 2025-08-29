@@ -1,0 +1,63 @@
+{
+    "name": "Nxchange Gateway",
+    "version": "1.0",
+    "client": {
+        "organization": "Nxchange",
+        "connection": {
+            "timeout": {
+                "peer": {
+                    "endorser": 300
+                },
+                "orderer": 300
+            }
+        },
+        "channels": [
+            {
+                "id": "baasnxchangechannel",
+                "contracts": ["AccountContract", "TransactionAssetContract"]
+            }
+        ]
+    },
+    "organizations": {
+        "Nxchange": {
+            "mspid": "nxchangemsp",
+            "peers": [
+                "Nxchange Peer","Disaster"
+            ],
+            "certificateAuthorities": [
+                "Nxchange CA"
+            ]
+        }
+    },
+    "certificateAuthorities": {
+        "Nxchange CA": {
+            "url": "https://baas-ibm-hlfsupp-dev-nxchangeca-ca.apps.ocp-eu-test.windmill.local:443",
+            "caName": "ca",
+            "tlsCACerts": {
+                "pem": [
+                    "-----BEGIN CERTIFICATE-----\nMIIC8DCCApegAwIBAgIRAOyTrgwNUjEkLRsens81QQMwCgYIKoZIzj0EAwIwgacx\nCzAJBgNVBAYTAlVTMRcwFQYDVQQIEw5Ob3J0aCBDYXJvbGluYTEPMA0GA1UEBxMG\nRHVyaGFtMQwwCgYDVQQKEwNJQk0xEzARBgNVBAsTCkJsb2NrY2hhaW4xSzBJBgNV\nBAMTQmJhYXMtaWJtLWhsZnN1cHAtZGV2LW54Y2hhbmdlY2EtY2EuYXBwcy5vY3At\nZXUtdGVzdC53aW5kbWlsbC5sb2NhbDAeFw0yNDAxMDIxNjUxMTFaFw0zMzEyMzAx\nNjUxMTFaMIGnMQswCQYDVQQGEwJVUzEXMBUGA1UECBMOTm9ydGggQ2Fyb2xpbmEx\nDzANBgNVBAcTBkR1cmhhbTEMMAoGA1UEChMDSUJNMRMwEQYDVQQLEwpCbG9ja2No\nYWluMUswSQYDVQQDE0JiYWFzLWlibS1obGZzdXBwLWRldi1ueGNoYW5nZWNhLWNh\nLmFwcHMub2NwLWV1LXRlc3Qud2luZG1pbGwubG9jYWwwWTATBgcqhkjOPQIBBggq\nhkjOPQMBBwNCAASpuCK3od8rwkE0a9GfK0sgZSDJgqu9YORZgBIQ7LHt9T12TLH1\nJAbLAdQ5hHW0Pu9wNbCjX0PRATQaGuiP2tXvo4GhMIGeMIGbBgNVHREEgZMwgZCC\nQmJhYXMtaWJtLWhsZnN1cHAtZGV2LW54Y2hhbmdlY2EtY2EuYXBwcy5vY3AtZXUt\ndGVzdC53aW5kbWlsbC5sb2NhbIJKYmFhcy1pYm0taGxmc3VwcC1kZXYtbnhjaGFu\nZ2VjYS1vcGVyYXRpb25zLmFwcHMub2NwLWV1LXRlc3Qud2luZG1pbGwubG9jYWww\nCgYIKoZIzj0EAwIDRwAwRAIge/V7XSsG6fqhHB/5vr4VVdGk3CKCCwdrLk4/5/uP\nFcUCIDA5gRta0285JoQ1IqpWi1IgC/iJxAUwRO5YMdcyQW2I\n-----END CERTIFICATE-----\n"
+                ]
+            }
+        }
+    },
+    "peers": {
+        "Nxchange Peer": {
+            "url": "baas-ibm-hlfsupp-dev-nxchangepeer-peer.apps.ocp-eu-test.windmill.local:443",
+            "host": "baas-ibm-hlfsupp-dev-nxchangepeer-peer.apps.ocp-eu-test.windmill.local",
+            "tlsCACerts": {
+                "pem": "-----BEGIN CERTIFICATE-----\nMIICFDCCAbqgAwIBAgIUE8aBrX32zIwOmVgEMOSwYdCxMCwwCgYIKoZIzj0EAwIw\naDELMAkGA1UEBhMCVVMxFzAVBgNVBAgTDk5vcnRoIENhcm9saW5hMRQwEgYDVQQK\nEwtIeXBlcmxlZGdlcjEPMA0GA1UECxMGRmFicmljMRkwFwYDVQQDExBueGNoYW5n\nZWNhLXRsc2NhMB4XDTI0MDEwMjE2NDYwMFoXDTM4MTIyOTE2NDYwMFowaDELMAkG\nA1UEBhMCVVMxFzAVBgNVBAgTDk5vcnRoIENhcm9saW5hMRQwEgYDVQQKEwtIeXBl\ncmxlZGdlcjEPMA0GA1UECxMGRmFicmljMRkwFwYDVQQDExBueGNoYW5nZWNhLXRs\nc2NhMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4uCooy5v9d9VbgFOM9FA1Aqv\nZ+m+8rB9GkXEp45+qwJ1QLCRNXMPP/bcvcdFgiH9Ao5EBC/q5sEg3kqi5pwE/qNC\nMEAwDgYDVR0PAQH/BAQDAgEGMA8GA1UdEwEB/wQFMAMBAf8wHQYDVR0OBBYEFGq3\ne1syXwLG/h1cKhI9kMEO/SljMAoGCCqGSM49BAMCA0gAMEUCIQCFdzoeh+4Ha98n\nH5Kfa+BxZWpfOEqENk3CfvFzeLAvwwIgdIks+tGEol+1qi7XhyqNsisq8GGAa3i5\nyvsRZGvHpOo=\n-----END CERTIFICATE-----\n"
+            }
+        },
+        "Disaster": {
+            "url": "baas-ibm-hlfsupp-dev-disaster-peer.apps.ocp-eu-test.windmill.local:443",
+            "host": "baas-ibm-hlfsupp-dev-disaster-peer.apps.ocp-eu-test.windmill.local",
+            "tlsCACerts": {
+                "pem": "-----BEGIN CERTIFICATE-----\nMIICFDCCAbqgAwIBAgIUE8aBrX32zIwOmVgEMOSwYdCxMCwwCgYIKoZIzj0EAwIw\naDELMAkGA1UEBhMCVVMxFzAVBgNVBAgTDk5vcnRoIENhcm9saW5hMRQwEgYDVQQK\nEwtIeXBlcmxlZGdlcjEPMA0GA1UECxMGRmFicmljMRkwFwYDVQQDExBueGNoYW5n\nZWNhLXRsc2NhMB4XDTI0MDEwMjE2NDYwMFoXDTM4MTIyOTE2NDYwMFowaDELMAkG\nA1UEBhMCVVMxFzAVBgNVBAgTDk5vcnRoIENhcm9saW5hMRQwEgYDVQQKEwtIeXBl\ncmxlZGdlcjEPMA0GA1UECxMGRmFicmljMRkwFwYDVQQDExBueGNoYW5nZWNhLXRs\nc2NhMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4uCooy5v9d9VbgFOM9FA1Aqv\nZ+m+8rB9GkXEp45+qwJ1QLCRNXMPP/bcvcdFgiH9Ao5EBC/q5sEg3kqi5pwE/qNC\nMEAwDgYDVR0PAQH/BAQDAgEGMA8GA1UdEwEB/wQFMAMBAf8wHQYDVR0OBBYEFGq3\ne1syXwLG/h1cKhI9kMEO/SljMAoGCCqGSM49BAMCA0gAMEUCIQCFdzoeh+4Ha98n\nH5Kfa+BxZWpfOEqENk3CfvFzeLAvwwIgdIks+tGEol+1qi7XhyqNsisq8GGAa3i5\nyvsRZGvHpOo=\n-----END CERTIFICATE-----\n"
+            }
+        }
+    },
+    "identity": {
+        "userEnrollmentId": "nxchangeappuser",
+        "userEnrollmentSecret": "XK6IGYsmUgiuOLAge8Co"
+    }
+}

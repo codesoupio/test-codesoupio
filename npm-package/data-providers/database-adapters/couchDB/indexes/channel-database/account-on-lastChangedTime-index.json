@@ -1,0 +1,13 @@
+{
+  "index": {
+    "partial_filter_selector": {
+      "docType": {
+        "$eq": "Account"
+      }
+    },
+    "fields": ["lastChangedTime"]
+  },
+  "ddoc": "account-on-lastChangedTime-index",
+  "name": "account-on-lastChangedTime-index",
+  "type": "json"
+}
